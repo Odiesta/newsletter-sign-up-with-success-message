@@ -1,0 +1,57 @@
+@use "variables" as v;
+
+.product {
+  &__img-wrapper {
+    @media screen and (min-width: 425px) {
+      display: flex;
+      justify-content: center;
+    }
+  }
+
+  &__img {
+  }
+
+  &__content {
+    padding: 2rem;
+
+    @media screen and (min-width: 1024px) {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+  }
+
+  &__title {
+    @include v.text-preset-1-mobile;
+
+    @media screen and (min-width: 1024px) {
+      @include v.text-preset-1;
+    }
+  }
+
+  &__description {
+    margin-top: v.$spacing-200;
+    @include v.text-preset-2-regular;
+  }
+
+  &__list {
+    list-style: none;
+    margin: v.$spacing-300 0 v.$spacing-400;
+  }
+
+  &__item {
+    @include v.text-preset-2-regular;
+    display: flex;
+    align-items: flex-start;
+    gap: v.$spacing-200;
+  }
+
+  &__item-icon {
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: v.$spacing-200;
+  }
+}

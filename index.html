@@ -37,26 +37,85 @@
   </head>
   <body>
     <!-- Sign-up form start -->
+    <div class="container">
+      <div class="product__img-wrapper">
+        <picture>
+          <source
+            media="(min-width: 1024px)"
+            srcset="assets/images/illustration-sign-up-desktop.svg"
+          />
+          <source
+            media="(min-width: 768px)"
+            srcset="assets/images/illustration-sign-up-tablet.svg"
+          />
+          <img
+            src="assets/images/illustration-sign-up-mobile.svg"
+            alt="illustration sign up mobile"
+            class="product__img"
+          />
+        </picture>
+      </div>
+      <div class="product__content">
+        <h1 class="product__title">Stay updated!</h1>
+        <p class="product__description">
+          Join 60,000+ product managers receiving monthly updates on:
+        </p>
+        <ul class="product__list">
+          <li class="product__item">
+            <img
+              src="assets/images/icon-list.svg"
+              alt="icon list"
+              class="product__item-icon"
+            />
+            Product discovery and building what matters
+          </li>
+          <li class="product__item">
+            <img
+              src="assets/images/icon-list.svg"
+              alt="icon list"
+              class="product__item-icon"
+            />
+            Measuring to ensure updates are a success
+          </li>
+          <li class="product__item">
+            <img
+              src="assets/images/icon-list.svg"
+              alt="icon list"
+              class="product__item-icon"
+            />
+            And much more!
+          </li>
+        </ul>
+        <form class="product__form" id="product__form" action="#">
+          <div class="input__container">
+            <label class="input__email-label" for="user-email"
+              >Email Address</label
+            >
+            <input
+              type="email"
+              id="user-email"
+              name="email"
+              placeholder="email@company.com"
+              autocomplete="email"
+              class="input__email"
+            />
+            <span class="input__error-message">Valid email required</span>
+          </div>
+          <button-custom text="Subscribe to monthly newsletter"></button-custom>
+        </form>
+      </div>
+    </div>
 
-    Stay updated! Join 60,000+ product managers receiving monthly updates on:
-    Product discovery and building what matters Measuring to ensure updates are
-    a success And much more! Email address email@company.com Subscribe to
-    monthly newsletter
+    <custom-modal></custom-modal>
 
-    <!-- Sign-up form end -->
-
-    <!-- Success message start -->
-
-    Thanks for subscribing! A confirmation email has been sent to
-    ash@loremcompany.com. Please open it and click the button inside to confirm
-    your subscription. Dismiss message
-
-    <!-- Success message end -->
-
-    <footer class="attribution">
+    <!-- <footer class="attribution">
       Challenge by
       <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
       Coded by <a href="#">Your Name Here</a>.
-    </footer>
+    </footer> -->
+
+    <script src="components/Button.js"></script>
+    <script src="components/Modals.js"></script>
+    <script src="script.js"></script>
   </body>
 </html>

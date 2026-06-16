@@ -1,0 +1,25 @@
+@use "variables" as v;
+
+.button {
+  border: none;
+  padding: v.$spacing-200;
+  background-color: v.$blue-800;
+  color: v.$white;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  width: 100%;
+  @include v.text-preset-2-bold;
+
+  &:active {
+    background-image: v.$gradient;
+    box-shadow: 0 0 3rem v.$red;
+  }
+
+  &:focus {
+    outline: 3px solid v.$blue-800;
+  }
+
+  &:focus:active {
+    outline: 3px solid v.$red;
+  }
+}

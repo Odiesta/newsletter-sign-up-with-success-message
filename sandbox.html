@@ -13,7 +13,7 @@
     <title>Sandbox Component</title>
   </head>
   <body>
-    <div class="input__container">
+    <!-- <div class="input__container">
       <label class="input__email-label" for="user-email">Email Address</label>
       <input
         type="email"
@@ -23,7 +23,25 @@
         autocomplete="email"
         class="input__email"
       />
-      <span class="input__error-message">Valid email address required</span>
+      <span class="input__error-message">Valid email required</span>
+    </div> -->
+
+    <!-- <button text="Subscribe to monthly newsletter" class="button"></button> -->
+
+    <div class="modal">
+      <div class="modal__icon-wrapper">
+        <img src="assets/images/icon-success.svg" alt="" class="modal__icon" />
+      </div>
+      <h1 class="modal__title">Thanks for subscribing!</h1>
+      <p class="modal__description">
+        A confirmation email has been sent to
+        <span class="modal__email">ash@loremcompany.com</span>. Please open it
+        and click the button inside to confirm your subscription. Dismiss
+        message
+      </p>
+      <button-custom text="Dismiss message"></button-custom>
     </div>
+
+    <script src="components/Button.js"></script>
   </body>
 </html>

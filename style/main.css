@@ -11,11 +11,44 @@ html {
 body {
   font-family: "Roboto", sans-serif;
 }
+@media screen and (min-width: 425px) {
+  body {
+    background-color: #242742;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+  }
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+}
+@media screen and (min-width: 425px) {
+  .container {
+    padding: 2rem;
+    border-radius: 2rem;
+    background-color: #fff;
+    max-width: 45rem;
+    margin: 0 auto;
+  }
+}
+@media screen and (min-width: 768px) {
+  .container {
+    max-width: 60rem;
+  }
+}
+@media screen and (min-width: 1024px) {
+  .container {
+    flex-direction: row-reverse;
+    max-width: 102.4rem;
+  }
+}
 
 .input__container {
   display: grid;
   grid-template-columns: 1fr auto;
-  padding: 1rem;
 }
 .input__email-label {
   grid-column: 1;
@@ -71,6 +104,133 @@ body {
 }
 .input__email:invalid ~ .input__error-message {
   display: inline;
+}
+
+.button {
+  border: none;
+  padding: 1.6rem;
+  background-color: #242742;
+  color: #fff;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  width: 100%;
+  font-size: 1.6rem;
+  line-height: 1.5;
+  letter-spacing: 0;
+  font-weight: bold;
+}
+.button:active {
+  background-image: linear-gradient(to right, #ff6a3a, #ff527b);
+  box-shadow: 0 0 3rem #ff6155;
+}
+.button:focus {
+  outline: 3px solid #242742;
+}
+.button:focus:active {
+  outline: 3px solid #ff6155;
+}
+
+.modal-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  background-color: #fff;
+  min-height: 100%;
+  min-width: 100%;
+}
+@media screen and (min-width: 425px) {
+  .modal {
+    margin: 1rem;
+    max-width: 45rem;
+    padding: 4rem;
+    border-radius: 2rem;
+    box-shadow: 0 0 5rem #949494;
+    min-height: auto;
+    min-width: auto;
+  }
+}
+.modal__title {
+  margin-top: 2rem;
+  font-size: 4rem;
+  line-height: 1;
+  letter-spacing: 0;
+  font-weight: bold;
+}
+.modal__description {
+  margin: 2rem 0;
+  font-size: 1.6rem;
+  line-height: 1.5;
+  letter-spacing: 0;
+  font-weight: normal;
+}
+.modal__email {
+  font-weight: bold;
+}
+
+@media screen and (min-width: 425px) {
+  .product__img-wrapper {
+    display: flex;
+    justify-content: center;
+  }
+}
+.product__content {
+  padding: 2rem;
+}
+@media screen and (min-width: 1024px) {
+  .product__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+.product__title {
+  font-size: 4rem;
+  line-height: 1;
+  letter-spacing: 0;
+  font-weight: bold;
+}
+@media screen and (min-width: 1024px) {
+  .product__title {
+    font-size: 5.6rem;
+    line-height: 1;
+    letter-spacing: 0;
+    font-weight: bold;
+  }
+}
+.product__description {
+  margin-top: 1.6rem;
+  font-size: 1.6rem;
+  line-height: 1.5;
+  letter-spacing: 0;
+  font-weight: normal;
+}
+.product__list {
+  list-style: none;
+  margin: 2.4rem 0 3.2rem;
+}
+.product__item {
+  font-size: 1.6rem;
+  line-height: 1.5;
+  letter-spacing: 0;
+  font-weight: normal;
+  display: flex;
+  align-items: flex-start;
+  gap: 1.6rem;
+}
+.product__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
 }
 
 /*# sourceMappingURL=main.css.map */
