@@ -1,0 +1,64 @@
+@use "variables" as v;
+
+.input {
+  &__container {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    padding: 1rem;
+  }
+
+  &__email-label {
+    grid-column: 1;
+    grid-row: 1;
+    @include v.text-preset-2-bold;
+    color: v.$blue-800;
+  }
+
+  &__email {
+    grid-row: 2;
+    grid-column: 1 / -1;
+    @include v.text-preset-2-regular;
+    margin-top: 1rem;
+    color: v.$blue-800;
+    border: 1px solid v.$grey;
+    border-radius: 0.5rem;
+    padding: 1rem 2rem;
+
+    &:focus {
+      outline: none;
+      border-color: v.$blue-800;
+      color: v.$blue-800;
+    }
+
+    &:invalid {
+      background-color: v.$red-100;
+      border-color: v.$red;
+      color: v.$red;
+    }
+
+    &:focus:invalid {
+      border-color: v.$red;
+    }
+
+    &:focus-visible {
+      outline: 1px solid v.$blue-800;
+    }
+
+    &:focus-visible:invalid {
+      outline: 1px solid v.$red;
+    }
+  }
+
+  &__error-message {
+    grid-row: 1;
+    grid-column: 2;
+    display: none;
+    color: v.$red;
+    @include v.text-preset-3;
+    margin-left: auto;
+
+    .input__email:invalid ~ & {
+      display: inline;
+    }
+  }
+}
