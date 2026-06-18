@@ -47,7 +47,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Github](https://github.com/Odiesta/newsletter-sign-up-with-success-message)
+- Solution URL: [Frontendmentor](https://www.frontendmentor.io/solutions/newsletter-sign-up-form-using-web-component-sass-wYW9ehPUvN)
 - Live Site URL: [Netlify](https://grand-tarsier-361e3c.netlify.app/)
 
 ## My process
