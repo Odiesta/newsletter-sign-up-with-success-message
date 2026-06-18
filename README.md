@@ -47,8 +47,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Github](https://github.com/Odiesta/newsletter-sign-up-with-success-message)
+- Live Site URL: [Netlify](https://grand-tarsier-361e3c.netlify.app/)
 
 ## My process
 
