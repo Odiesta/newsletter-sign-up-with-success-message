@@ -17,11 +17,11 @@
     grid-row: 2;
     grid-column: 1 / -1;
     @include v.text-preset-2-regular;
-    margin-top: 1rem;
+    margin-top: v.$spacing-200;
     color: v.$blue-800;
     border: 1px solid v.$grey;
-    border-radius: 0.5rem;
-    padding: 1rem 2rem;
+    border-radius: v.$spacing-100;
+    padding: v.$spacing-200 v.$spacing-300;
 
     &:focus {
       outline: none;

@@ -28,19 +28,25 @@
 
     <!-- <button text="Subscribe to monthly newsletter" class="button"></button> -->
 
-    <div class="modal">
-      <div class="modal__icon-wrapper">
-        <img src="assets/images/icon-success.svg" alt="" class="modal__icon" />
+    <div class="modal" style="display: none">
+      <div class="modal__wrapper">
+        <div class="modal__icon-wrapper">
+          <img
+            src="assets/images/icon-success.svg"
+            alt=""
+            class="modal__icon"
+          />
+        </div>
+        <h1 class="modal__title">Thanks for subscribing!</h1>
+        <p class="modal__description">
+          A confirmation email has been sent to
+          <span class="modal__email">${email}</span>. Please open it and click
+          the button inside to confirm your subscription. Dismiss message
+        </p>
       </div>
-      <h1 class="modal__title">Thanks for subscribing!</h1>
-      <p class="modal__description">
-        A confirmation email has been sent to
-        <span class="modal__email">ash@loremcompany.com</span>. Please open it
-        and click the button inside to confirm your subscription. Dismiss
-        message
-      </p>
       <button-custom text="Dismiss message"></button-custom>
     </div>
+    <div class="modal-overlay"></div>
 
     <script src="components/Button.js"></script>
   </body>

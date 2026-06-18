@@ -6,7 +6,7 @@ class Modal extends HTMLElement {
   show() {
     const modalDiv = this.querySelector(".modal");
     const overlay = this.querySelector(".modal-overlay");
-    modalDiv.style.display = "block";
+    modalDiv.style.display = "flex";
     overlay.style.display = "block";
   }
 
@@ -29,16 +29,21 @@ class Modal extends HTMLElement {
     const email = this.getAttribute("email") || "your@email.com";
     this.innerHTML = `
     <div class="modal" style="display: none">
-      <div class="modal__icon-wrapper">
-        <img src="assets/images/icon-success.svg" alt="" class="modal__icon" />
+      <div class="modal__wrapper">
+        <div class="modal__icon-wrapper">
+          <img
+            src="assets/images/icon-success.svg"
+            alt=""
+            class="modal__icon"
+          />
+        </div>
+        <h1 class="modal__title">Thanks for subscribing!</h1>
+        <p class="modal__description">
+          A confirmation email has been sent to
+          <span class="modal__email">${email}</span>. Please open it and click
+          the button inside to confirm your subscription. Dismiss message
+        </p>
       </div>
-      <h1 class="modal__title">Thanks for subscribing!</h1>
-      <p class="modal__description">
-        A confirmation email has been sent to
-        <span class="modal__email">${email}</span>. Please open it
-        and click the button inside to confirm your subscription. Dismiss
-        message
-      </p>
       <button-custom text="Dismiss message"></button-custom>
     </div>
     <div class="modal-overlay"></div>

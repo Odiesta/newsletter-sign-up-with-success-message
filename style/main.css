@@ -27,8 +27,8 @@ body {
 }
 @media screen and (min-width: 425px) {
   .container {
-    padding: 2rem;
-    border-radius: 2rem;
+    padding: 2.4rem;
+    border-radius: 2.4rem;
     background-color: #fff;
     max-width: 45rem;
     margin: 0 auto;
@@ -66,11 +66,11 @@ body {
   line-height: 1.5;
   letter-spacing: 0;
   font-weight: normal;
-  margin-top: 1rem;
+  margin-top: 1.6rem;
   color: #242742;
   border: 1px solid #949494;
-  border-radius: 0.5rem;
-  padding: 1rem 2rem;
+  border-radius: 0.8rem;
+  padding: 1.6rem 2.4rem;
 }
 .input__email:focus {
   outline: none;
@@ -111,7 +111,7 @@ body {
   padding: 1.6rem;
   background-color: #242742;
   color: #fff;
-  border-radius: 0.5rem;
+  border-radius: 0.8rem;
   cursor: pointer;
   width: 100%;
   font-size: 1.6rem;
@@ -121,7 +121,7 @@ body {
 }
 .button:active {
   background-image: linear-gradient(to right, #ff6a3a, #ff527b);
-  box-shadow: 0 0 3rem #ff6155;
+  box-shadow: 0 0 3.2rem #ff6155;
 }
 .button:focus {
   outline: 3px solid #242742;
@@ -147,27 +147,31 @@ body {
   background-color: #fff;
   min-height: 100%;
   min-width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding: 0 2.4rem;
 }
 @media screen and (min-width: 425px) {
   .modal {
     margin: 1rem;
     max-width: 45rem;
     padding: 4rem;
-    border-radius: 2rem;
-    box-shadow: 0 0 5rem #949494;
+    border-radius: 2.4rem;
+    box-shadow: 0 0 4.8rem #949494;
     min-height: auto;
     min-width: auto;
   }
 }
 .modal__title {
-  margin-top: 2rem;
+  margin-top: 2.4rem;
   font-size: 4rem;
   line-height: 1;
   letter-spacing: 0;
   font-weight: bold;
 }
 .modal__description {
-  margin: 2rem 0;
+  margin: 2.4rem 0;
   font-size: 1.6rem;
   line-height: 1.5;
   letter-spacing: 0;
@@ -184,7 +188,7 @@ body {
   }
 }
 .product__content {
-  padding: 2rem;
+  padding: 2.4rem;
 }
 @media screen and (min-width: 1024px) {
   .product__content {

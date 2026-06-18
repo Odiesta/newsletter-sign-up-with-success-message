@@ -8,11 +8,8 @@
     }
   }
 
-  &__img {
-  }
-
   &__content {
-    padding: 2rem;
+    padding: v.$spacing-300;
 
     @media screen and (min-width: 1024px) {
       display: flex;
@@ -44,9 +41,6 @@
     display: flex;
     align-items: flex-start;
     gap: v.$spacing-200;
-  }
-
-  &__item-icon {
   }
 
   &__form {
