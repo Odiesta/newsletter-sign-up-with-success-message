@@ -11,7 +11,7 @@
   &__content {
     padding: v.$spacing-300;
 
-    @media screen and (min-width: 1024px) {
+    @media screen and (min-width: 102.4rem) {
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -21,7 +21,7 @@
   &__title {
     @include v.text-preset-1-mobile;
 
-    @media screen and (min-width: 1024px) {
+    @media screen and (min-width: 102.4rem) {
       @include v.text-preset-1;
     }
   }
